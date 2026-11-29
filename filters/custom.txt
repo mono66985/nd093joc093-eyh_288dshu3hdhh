@@ -1,7 +1,7 @@
 ! Title: Custom AdGuard Filter (Optimized)
 ! Description: Rule-based filtering (safe)
-! Version: 2026.11.25
-! TimeUpdated: 2026-11-25T07:30:54+00:00
+! Version: 2026.11.29
+! TimeUpdated: 2026-11-29T06:10:04+00:00
 ! Expires: 1 days
 ! Homepage: None
 !
@@ -48,8 +48,6 @@ windowsforum.kr,seoul.co.kr,xportsnews.com,yonhapnewstv.co.kr,goodgag.net,dailyc
 wowtv.co.kr,cafe.naver.com##[class*='Banner']
 3rd.supply##.h-hori-ad
 3rd.supply##.text-center:has(sp-common-adsense)
-[$domain=/^darkg[a-z0-9]*\.com/]###side-popup, #posterWrap, a[class*="banner"]
-[$domain=/^darkg[a-z0-9]*\.com/]##+js(nano-stb, tick, 1000)
 [$domain=/^fxfx[0-9]*\.com/]##.top-banner
 [$domain=/^hoohootv[0-9]*\.[a-z]{2,}/]###img_row_container
 [$domain=/^mingky[0-9]*\.com/]##a.grid-asset[target="_blank"]:has(> img[alt])
@@ -83,6 +81,7 @@ battlepage.com##div[style$="min-height:200px;"]
 bbs.ruliweb.com##div.clear:has([style*='overflow-x'])
 bbs.ruliweb.com##tr:has(.nick[style^='display: inline-block'])
 biz.chosun.com##aside > div.flex-chain-wrapper:has(> section > div > .raw-html > iframe[width="300"])
+biz.chosun.com##section.article-body > div[style^="height:"]:has(> iframe)
 boannews.com##.view-top-banner
 boardlife.co.kr##a.detail-promo[rel*="sponsored"]
 boardlife.co.kr##div.sponsor-banner-wrap
@@ -319,6 +318,7 @@ yozm.wishket.com##[data-testid^="advertisement-"]
 ||adraction.co.kr^
 ||api.craken.co.kr^
 ||api.hobos.studio/v1/ads$domain=xn--v69ak0xskm.com
+||api.ydydapi*.com/embed/play-ads
 ||asked-front.pages.dev/kakaoad
 ||boardlife.co.kr/js/ad
 ||bokuennews.com/data/banner
@@ -384,7 +384,6 @@ newneek.co#$#header.sticky { top: 0 !important; }
 phdkim.net##.app-smart-banner
 quasarzone.com##.best-official-news, .new-official-news, .best-official-news-container, .new-official-news-container, .new-partner-saleinfo-container
 search.dcinside.com##.right_content
-search.naver.com##.ban_whale_wrap
 cafe.naver.com##+js(remove-class, disable-select, #ct)
 fmkorea.com##+js(set, link_url, '')
 gmarket.co.kr##+js(set, mouseRightButtonDisabled, noopFunc)
