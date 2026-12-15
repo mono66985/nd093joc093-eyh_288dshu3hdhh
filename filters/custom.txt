@@ -1,7 +1,7 @@
 ! Title: Custom AdGuard Filter (Optimized)
 ! Description: Rule-based filtering (safe)
-! Version: 2026.12.14
-! TimeUpdated: 2026-12-14T07:26:31+00:00
+! Version: 2026.12.15
+! TimeUpdated: 2026-12-15T09:40:16+00:00
 ! Expires: 1 days
 ! Homepage: None
 !
@@ -298,7 +298,6 @@ yonhapnewstv.co.kr##.main-banner-area
 yonhapnewstv.co.kr##.view-ad-center
 yonhapnewstv.co.kr##section[class^="popular"]
 youthassembly.kr##.coupang-box
-yozm.wishket.com##[data-testid="top-banner"]
 yozm.wishket.com##[data-testid^="advertisement-"]
 ||*nestads.*
 ||ader.naver.com/*c=m_$all
