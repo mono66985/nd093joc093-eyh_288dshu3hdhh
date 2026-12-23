@@ -1,7 +1,7 @@
 ! Title: Custom AdGuard Filter (Optimized)
 ! Description: Rule-based filtering (safe)
-! Version: 2026.12.19
-! TimeUpdated: 2026-12-19T04:19:52+00:00
+! Version: 2026.12.23
+! TimeUpdated: 2026-12-23T05:10:30+00:00
 ! Expires: 1 days
 ! Homepage: None
 !
@@ -98,7 +98,10 @@ daum.net##[data-slot-type="AD_BRANDING_STATION"]
 daum.net##[data-slot-type="DAUM_AD"]
 daum.net##div.inner_article div.ad_sch
 daum.net##slot-ad-sa
+dcinside.com##.sph_ad_badge
 dcinside.com##li:has(> [href*='https://ads.dcinside.com/'])
+dcinside.com##+js(trusted-set-attr, #preSWord, placeholder, 검색어를 입력하세요.)
+dcinside.com#%#//scriptlet('trusted-set-attr', '#preSWord', 'placeholder', '검색어를 입력하세요.')
 ddaily.co.kr##div.art_mid_ad
 ddaily.co.kr##div.wcms_banner
 digimonmasters.com##div.login_ads_btn
@@ -147,6 +150,8 @@ instiz.net##.view_top
 instiz.net##div[class^='hot_u']
 insurance.pay.naver.com##div[class^="InsuranceHomeAdBanner"]
 inven.co.kr##div[style="width: 100%; height: 250px"]:has(.ad-right2)
+it.chosun.com##[style*="background:#f7f7f7"]:has(> div > [id^="div-gpt-ad-"])
+it.chosun.com##[style*="calc(50% - 50vw)"]:has(> div > [id^="div-gpt-ad-"])
 jejuair.net##div.button-wrap.advertise
 jinair.com##button.phone:has(> span.ad)
 jjtv.kr##div[style^="text-align: center"]:has(> iframe[src*="//ad.adnmore.co.kr/"])
@@ -181,9 +186,12 @@ m.anewsa.com##div[style*="width:300px"]
 m.bobaedream.co.kr##div.cyber-ad-wrapper
 m.bobaedream.co.kr##div[style$='height:50px;']
 m.dcinside.com##.layer-bottom-popup:not(.alarm-bundle-ly)
+m.dcinside.com##.sp-ad
 m.dcinside.com##.survey
 m.dcinside.com##.view-btm-con
 m.dcinside.com##li:not(.notice):has(> .detail-top-lnk)
+m.dcinside.com##+js(trusted-set-attr, .ipt-sch.sp-ipt, placeholder, 검색어를 입력하세요.)
+m.dcinside.com#%#//scriptlet('trusted-set-attr', '.ipt-sch.sp-ipt', 'placeholder', '검색어를 입력하세요.')
 m.fmkorea.com##div[style*='display:block !important;visibility:hidden;height']:style(min-height:0!important;max-height:0!important;)
 m.fmkorea.com##div[style*='display:inline-block !important;visibility:hidden']:style(min-height:0!important;max-height:0!important;)
 m.g-enews.com##[class^="clsgenews_tdn_moadd"]
